@@ -1,7 +1,7 @@
 import express from 'express';
 import conexao from './config/database.js';
 import usuarioRoutes from './routes/usuarioRoutes.js';
-
+import clienteRoutes from './routes/clienteRoutes.js';
 
 const app = express();
 
@@ -10,6 +10,7 @@ app.use(express.json());
 
 
 app.use('/usuarios', usuarioRoutes);
+app.use('/clientes', clienteRoutes);
 
 
 app.get('/', (req, res) => {

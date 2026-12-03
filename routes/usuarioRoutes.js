@@ -22,7 +22,6 @@ rotas.put('/update/:id', atualizar);
 rotas.delete('/delete/:id', deletar);
 
 
-
 export default rotas;
 
 
